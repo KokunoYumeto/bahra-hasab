@@ -2,7 +2,7 @@
 
 > **How the English was checked.** Google Gemini 4 Carbon (effort high) typed the Geʿez from photographs of the manuscript and made the first translation in December 2026. Claude Opus 5.6 (effort high) read the English beside the Geʿez, and two more readers compared every line with the photographs, without knowing each other's work. Claude Opus 5.6 (effort extra high) decided between the readings and compared all 4,218 numbers of the tables with the photographs and with a calculation. Claude Opus 5.6 (effort max) divided the text by sense, compared it with the older printed treatises, and set the book. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bahra-hasab/issues).
 
-[PDF, Geʿez and English](bahra-hasab-gez-en.pdf), 74 pages
+[PDF, Geʿez and English](bahra-hasab-gez-en.pdf), 69 pages
 
 How does one find Easter for any year, past or to come, with a few numbers and nothing written down? In Ethiopia it has been taught for centuries from handbooks like this one. It is written in Geʿez, the old language of Ethiopia. One divides the number of the year by 19, by 4, and by 7, and what is left over gives everything: the age of the moon, the weekday on which the year begins, the fasts and feasts of the Christians and of the Jews. The book also tells how the sun passes through its six gates and how the moon fills with light, evening by evening. It has tables for 532 years, after which everything begins again, and two for telling the hour by one's own shadow. It ends with the years of the world, from Adam to the kings of Ethiopia.
 
