@@ -1,0 +1,11 @@
+# The Geʿez computus of Munich, Cod. aeth. 174: the transcription read a second time against the pictures
+
+The text is typed in `translation.tsv` (unit_id P01 to P21, leaf, part, number of lines, Geʿez with marks for leaf, column, and line, English). A check of single numbers has shown that there are misreadings in it, mostly in the numerals. So the whole is read again, letter by letter, by somebody who has not worked on it.
+
+- **Pictures of the leaves:** in `ethiopia_174/` (`ethiopia/leaves.json`, `ethiopia/cut.py`, and the head of `ethiopia/ETHIOPIA_COMPUTUS_EDITION.md` say which picture is which leaf). Cut out half columns with `python.exe` (fitz, PIL) and enlarge them, into your own folder `geez_K`.
+- **Work line by line:** first read the line from the picture, then compare it with the typed line. Every numeral is looked at enlarged: ፩ ፪ ፫ ፬ ፭ ፮ ፯ ፰ ፱ ፲ ፳ ፴ ፵ ፶ ፷ ፸ ፹ ፺ ፻ ፼ are easily confused in this hand (፮ and ፯, ፩ and ፬, ፲ and ፻, ፸ and ፯, ፺ and ፱). Compare how the scribe writes the same numeral elsewhere. Also: letters and vowel signs, words left out, words divided wrongly, what is red, what stands in the margin or between the lines.
+- **Then the sense:** where a number belongs to a rule, calculate (Python): the years of the world, epact and matqeʿ (they add to 30), the 19 years, the additions of the feasts, the cycle of 532 years. The calculation helps to look again; it does not decide what stands on the leaf. If the scribe has made a slip, his text stays and you say so.
+- Do not open `books/small/computus/` (another reader's proposals lie there; yours have to be independent), and do not take the word of `tr/notes.tsv` about slips of the scribe.
+
+**Write** `second_reading_K.tsv`, tab-separated, saved after every leaf: unit, leaf and line, typed Geʿez, what the leaf has, how sure (sure, probable, doubtful), what changes in the English (old words, new words, exactly as in the file), remark. One line for each difference; only real ones, no spelling variants of the same letter. At the end one line for each leaf: read whole, or what could not be read.
+Change nothing else, use no website, start no helper. Your answer to me: leaves read, number of differences by certainty, the five that change the sense most, and your judgment of the transcription and of the English in three sentences.

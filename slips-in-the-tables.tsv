@@ -1,0 +1,102 @@
+leaf	row	column	year of the table	written	calculated	remark
+8r	L03	wq	3	-	1	the place is empty
+8r	L03	fast	3	18	29	
+8r	L04	wq	4	1	6	
+8r	L05	wq	5	6	3	the last sign is 6 or 7
+8r	L16	wt	16	2 3	3	both numbers stand side by side
+8r	L19	term	19	20	22	
+8r	L19	easter	19	20	25	
+8v	L04	wq	42	6	4	the last sign is 6 or 7
+8v	L10	term	48	30	1	
+8v	L13	easter	51	28	29	
+10r	L02	term	78	19	29	
+10r	R02	term	97	28	29	
+10r	R11	easter	106	24	21	
+10v	L16	term	130	20	25	
+10v	R03	easter	136	28	25	
+10v	R05	wt	138	4	2	
+10v	R16	term	149	20	25	
+12ar	L01	wt	153	4	7	
+12ar	L08	wt	160	4	1	
+12ar	L19	fast	171	20	29	
+12ar	R11	term	182	4	20	
+12ar	R11	wt	182	2	4	
+12ar	R11	easter	182	10	24	
+12ar	R19	wq	190	2	1	
+12av	L02	term	192	19	29	
+12av	L03	wt	193	3	2	
+12av	L11	easter	201	11	21	
+12av	R01	wt	210	5	1	
+13r	R11	easter	258	17	27	the last sign is 6 or 7
+13r	R12	fast	259	7	17	the last sign is 6 or 7
+13r	R19	term	266	20	22	
+13v	L03	wt	269	3	6	
+13v	L10	wq	276	2	4	
+13v	L10	fast	276	16	9	the last sign is 6 or 7
+13v	R13	term	298	20	28	
+13v	R13	wt	298	6	1	the last sign is 6 or 7
+13v	R17	term	302	19	14	
+13v	R17	wt	302	6	1	the last sign is 6 or 7
+12r	R03	term	326	17	18	the last sign is 6 or 7
+12r	R14	wt	337	8	6	
+12r	R16	term	339	20	25	
+12r	R16	wt	339	2	7	
+12r	R19	fast	342	28	2	
+12r	R19	wt	342	7	3	the last sign is 6 or 7
+12v	L17	wq	359	7	1	the last sign is 6 or 7
+12v	R01	wq	362	4	1	
+16r	L02	term	382	19	29	
+16r	L16	wt	396	1	2	
+16r	R19	term	418	27	22	the last sign is 6 or 7
+16v	L01	wq	419	3	2	
+16v	L12	easter	430	18	15	
+16v	L14	fast	432	21	24	
+16v	R03	fast	440	29	28	
+16v	R08	fast	445	24	29	
+16v	R17	easter	454	21	20	
+14r	L05	easter	461	18	27	
+14r	L06	term	462	18	15	
+14r	L07	fast	463	19	14	
+14r	L09	term	465	22	12	
+14r	L14	wt	470	1	4	
+14r	L15	term	471	9	6	
+14r	L15	wt	471	4	1	
+14r	L16	e	472	5	15	
+14r	L16	wq	472	2	5	
+14r	L16	easter	472	17	27	the last sign is 6 or 7
+14r	R05	term	480	20	26	
+14r	R16	e	491	5	15	
+14r	R16	term	491	6	25	the last sign is 6 or 7
+14r	R16	wt	491	4	1	
+14v	L07	wt	501	7	2	the last sign is 6 or 7
+14v	L10	fast	504	21	11	
+14v	R01	fast	514	24	20	
+14v	R01	term	514	13	10	
+14v	R01	wt	514	7	3	the last sign is 6 or 7
+14v	R04	fast	517	18	16	
+9r	S14	easter	14	14	24	
+9r	S18	fast	18	10	15	
+9r	S19	easter	19	14	24	
+9v	S06	nineveh	6	8	7	
+9v	S06	fast	6	22	21	
+9v	S09	nineveh	9	8	7	
+9v	S13	term	13	20	28	
+9v	S17	term	17	11	14	
+11r	S05	nineveh	5	2	22	
+11r	S05	fast	5	16	6	the last sign is 6 or 7
+11r	S10	nineveh	10	9	29	
+11r	S16	nineveh	16	12	22	
+11r	S16	fast	16	26	6	the last sign is 6 or 7
+11r	S19	wt	19	4	1	
+11v	S03	fast	3	23	26	
+11v	S14	easter	14	20	21	
+15r	S15	easter	15	16	12	the last sign is 6 or 7
+15r	S16	fast	16	13	3	
+15v	S02	term	2	24	29	
+15v	S04	easter	4	26	11	the last sign is 6 or 7
+15v	S09	nineveh	9	2	9	
+15v	S13	nineveh	13	15	25	
+15v	S13	fast	13	29	9	
+15v	S17	wt	17	1	4	
+9r	S08	easter mark	8	ጋ, Magābit	Miyāzyā	the mark of the month is wrong, the day is right
+8v	L09	name	47	እሙስ	ሐሙስ	a letter of the weekday is wrong

@@ -1,0 +1,71 @@
+unit	leaf_line	typed	leaf_has	certainty	english_old	english_new	remark
+P01	f4r.a03	ትእኃዝ	ትእኅዝ	sure	none	none	vowel only
+P01	f4r.a07	ወእምዘ፡	ወእምዝ፡	sure	From what remains to you out of 19, remove 1 year from it;	After this, from what remains to you out of 19, remove 1 year;	ዝ has the stroke at the upper left, as in ትእኅዝ of a03
+P01	f4r.a19	ይትፈጸም	ይትፌጸም	sure	none	none	vowel only; the same in 4v.a17
+P01	f4r.a20	ወይተርፍ	ወይተርፉ	probable	none	none	the letter lacks the head of ፍ; plural, as in 4v.b20-b21
+P01	f4r.a21	ዕለታት	ዕለተት	probable	none	none	slip of the scribe for ዕለታት; his text stays
+P01	f4r.a22	ወእመ	ወአመ	sure	When there is no epact, then	And when there is no epact, then	አ without the stroke at the upper left
+P01	f4r.a25	ወበመንፈቅ	ወበመናፍቅ	sure	and by the half-pair increment	and by the halves	the same word መናፍቀ stands in 4v.a16, where "1 half-pair increment at a time" is "one half (day) at a time": two months make 59 days, so one half for each month
+P01	f4r.a26	ሕፁፅ፡ወርኅ	ሕፀፀ፡ወርኅ	sure	which is the hollow month	which is the shortfall of the moon	two times the same letter ፀ, without any vowel sign; in b21 ሕፁፅ really stands, with the signs. ሕፀፀ ወርኅ is the shortfall, not the adjective
+P01	f4r.a27	ይበርኅ	ያበርኅ	sure	none	none	መ፡ at the beginning of the line has gone, as typed
+P01	f4r.b06	ኅፁፅ፡ወርኅ	ኅፀፀ፡ወርኅ	sure	Now a hollow month occurs on the 29th	Now the shortfall of the moon occurs on the 29th	see a26
+P01	f4r.b14	ኅፁፅ	ኅፀፀ	sure	it is not called hollow	it is not called a shortfall	see a26
+P02	f4v.a06	ሕፁፅ፡ወርኅ	ሕፀፀ፡ወርኅ	sure	which are the 6 of the hollow months and the 5 of Pāgʷəmen	which are the 6 of the shortfall of the moon and the 5 of Pāgʷəmen	see 4r.a26; 6 + 5 = 11
+P02	f4v.a17	ይትፈጸም	ይትፌጸም	sure	none	none	vowel only
+P02	f4v.b20	፴ወ፱	፵ወ፱	sure	and sometimes 39, and they cast out the 30 and 19 days remain	and sometimes 49, and they cast out the 30 and 19 days remain	the first sign has a cross-stroke between its two parts; the ፴ in the same line has not. 49 - 30 = 19, as the text itself says
+P02	f4v.b24	እሆሙ	ኢሆሙ	sure	none	none	፪ኢሆሙ, that is ክልኤሆሙ, with the end of the word written after the numeral
+P03	f5r.a05	የዕቆብ	ያዕቆብ	sure	none	none	vowel only
+P03	f5r.a14	ወበውስጠ	ወበውስጥ	sure	none	none	the same in a19, በውስጥ
+P03	f5r.a16	ጊርውፍ፡	ኂርውና፡	sure	God beforehand made a canopy for our fathers	God beforehand did kindness to our fathers	ኂርውና (ḫirwənnā), goodness, kindness. ኂ as in ኀበ with the foot of the i; ና as in ደመና of a14. There is no canopy in the text
+P03	f5r.a18	ኢይትረፍ	ኢይትርፍ	sure	none	none	
+P03	f5r.a20	አምቤቶሙ፡ወኢእመ፡	እምቤቶሙ፡ወጺኦሙ፡	sure	inside leafy boughs and upon the tops of their houses, or even for 7 days eating and drinking, they keep the feast.	inside leafy boughs and upon them, having gone out from their houses, for 7 days eating and drinking, they keep the feast.	ጺ is clear; the letter after it is አ or ኦ. ወጺኦሙ "having gone out"
+P03	f5r.a27	አብዓሎ	አብዓሉ	sure	passing over means celebrating it on each day, saying, "We went out from the bondage of Pharaoh, and passed over, and were separated."	passing over means: saying, "We went out from the bondage of Pharaoh, and passed over, and were separated," they kept the feast on each day.	ሉ as in ይብሉ of the same line; ሎ has a ring at the end of its stroke (4v.a23)
+P03	f5r.b02	እምክንያተ፡ሞገት፡	እምክንያተ፡ምንት፡	sure	by reason of the contention of the erring Jews, or rather crucifiers of God:	For what reason? The Jews, crucifiers of God, are separated from us:	b02 ends in ም (after it a faint rubbed trace), b03 begins with ንት: ምንት "what?". See the next line
+P03	f5r.b03	ሲሎያን፡እመኒ፡	ሌሉያን፡እምኒነ፡	sure	none	none	ሌሉያን "separated" (from ሌለየ, as ተሌለይነ in a26), እምኒነ for እምኔነ "from us"; English in the line before
+P03	f5r.b08	ዕለት፡እሁድ	ዕለተ፡እሁድ	probable	the root-day is Sunday;	the beginning of the day of Sunday;	
+P03	f5r.b10	ሰቡአ፡	ሰሉስ፡	sure	passing over Sunday and Monday of the seven-day week, he spoke of the 2 days of the sages	having passed over Sunday and Monday, Tuesday; for he spoke of the 2 days of the sages	ሰሉስ for ሠሉስ, Tuesday; b12 says that God revealed the computation on Tuesday, after the 2 days
+P03	f5r.b11	ጠቢባኒ፡	ጠቢባን፡	probable	none	none	the last letter is written over another one; no foot of ኒ to be seen. The English "of the sages" is right already
+P04	f5v.a04	ለፀሐይ	ለ<above: ፀ>ሐይ	sure	none	none	the ፀ was added small above the line
+P04	f5v.a07	በሐሙስ	ባሐሙስ	sure	none	none	vowel only
+P04	f5v.b17	፸፩ዕለት	፺፩ዕለት	sure	And in 1 kentros it stays for 71 days — 2 days.	And in 1 kentros, on the 91st day, it stays 2 days.	the first sign is the ፺ of this hand (6r.b01 and b05, where the calculation gives 98 and 91); its ፸ looks like ሮ (6r.b12 and b16). A quarter of the year has 91 days: 90 kentros take one day each, and one of them 2 days; the 2 ዕለት፡ added above the line belongs here
+P04	f5v.b24	በባዓቱ፡	በባዓቱ፡	doubtful	none	none	so it stands, ዓቱ in letters without the red strokes of a numeral; very probably the scribe's slip for በበ፬ቱ, and the English "by 4 kekros each time" is right: with 60 kekros to 12 hours, 4 kekros are 48 minutes, the daily delay of the moon
+P05	f6r.a01	ወኍልቁኒ፡	ወኍላቌሁኒ፡	sure	none	none	six letters: ወኍላ, ቁ or ቌ, ሁኒ
+P05	f6r.a06	ክፍሉኒ፡	ክፍሉሂ፡	sure	none	none	ሂ as in ብሂል
+P05	f6r.a18	ክፍልኒ፡	ክፍልሂ፡	sure	none	none	red; ሂ again
+P05	f6r.b01	፸ወ፰	፺ወ፰	sure	and 1 part out of 78 of the light of the sun.	and 1 part out of 98 of the light of the sun.	on the 15th day the moon has 1/7 of the light of the sun, so on day n it has n/105; the scribe gives 105, 98, 91, 84, 77, 70 and so on, 7 less each day. The sign is the ፺ of this hand
+P05	f6r.b05	፸ወ፩	፺ወ፩	sure	and 1 part out of 71 of the light of the sun.	and 1 part out of 91 of the light of the sun.	see b01; the same sign
+P05	f6r.b12	፻ወ፯	፸ወ፯	sure	and 1 part out of 107 parts of the sun.	and 1 part out of 77 parts of the sun.	see b01; the sign looks like ሮ and is the ፸ of this hand; ፻ looks like የ (a25, and 354 in 4v.a01)
+P05	f6r.b16	፻ብርሃነ	፸ብርሃነ	sure	and 1 part out of 100 of the light of the sun.	and 1 part out of 70 of the light of the sun.	see b01 and b12; the same sign
+P06	f6v.a23	እም፯ብርሃነ	እም፮ብርሃነ	probable	and shines with 1 part out of 7 of the light of the sun.	and shines with 1 part out of 6 [read: 7] of the light of the sun.	the foot of the sign has the open loop which only ፮ has in this hand (b13 ፮ዓርብ against b14 ፯ቀዳም; 5v.a14). A slip of the scribe: the series 105 ... 14 and 15 x 7 = 105 ask for 7
+P06	f6v.b09	፬ዕለቲሆሙ	፬ዕቲሆሙ	sure	none	none	አርባዕቲሆሙ, "the four of them", with the end of the word after the numeral; there is no ለ. The English is right already
+P06	f6v.b21	እድ፡	<margin: እ>ድ፡	sure	none	none	the እ was added small before the line
+P07	f7r.a08	ትገድፍ	ትገድፎ	sure	none	none	ፎ with the ring, as in ወትገድፎ; so also in b18
+P07	f7r.a10	ዕለት፡ምርያ	ዕለተ፡ምርያ	sure	And that day is called merya,	And that is the day of merya,	
+P07	f7r.a13	ወአመ፡	ወእመ፡	sure	And when Pāgʷəmen has 6 days,	And if Pāgʷəmen has 6 days,	እ with the stroke at the upper left
+P07	f7r.a17	ወይበጽሖሙ	ወያበጽሐሙ	sure	none	none	ያ sure; ሐ without the vowel sign, so also in a26 (ይበጽሐሙ)
+P07	f7r.a24	፪ዕለታት	፻ዕለታት	sure	and in 80 years 2 days remain,	and in 80 years 100 days remain,	the sign is the ፻ of this hand (that of 365 in a08 and of 532 in b08), without the foot of ፪ (a14, a21). 80 + 20 = 100, and 5 x 20 = 100, as the text goes on
+P07	f7r.b01	ዘታአትት	ዘተአትት	sure	none	none	vowel only
+P07	f7r.b17	ትገድፍ፡ለዝኩ	ትገድፎ፡ለዝኩ	sure	none	none	ፎ stands at the beginning of b18: "you discard it, that beginning of the qamar"
+P08	f7v.a02	ተገብዕ	ትገብዕ	sure	none	none	vowel only
+P08	f7v.a15	ወጳጉሜኒ	ወጳጉሜሂ	sure	none	none	ሂ with the foot
+P08	f7v.b16	በ፯?ወ፩	በ፺ወ፩	sure	in 7 and 1 days you find 8.	in 91 days you find it.	the ፺ of this hand (6r.b01, b05; 5v.b17): 91 days, a quarter of the year, 13 weeks, hence "the Sabbaths of Sabbaths"
+P08	f7v.b17	ረክብ፰ቅዱስ	ረክብ፡ቅዱስ	probable	none	none	no numeral: two dots between two short strokes with red points, the same ornamented divider as at the end of 6r.a05. English in the line before
+P08	f7v.b24	ወሠልስ?	ወ፴[..]	probable	by 1 day, 52 and a third, and 1 kekros.	in 1 day, 52 and 30 [one or two letters rubbed] and 1 kekros.	ሣ with the stroke of a numeral above it, as above ፶ and ፪ before it, so ፴; after it a letter like ሰ and a rubbed one
+P09	f17r.a04	ለዕለ፡መናፍቅ	ላዕለ፡መናፍቅ	sure	onto the half-pair month increment, the epact, and the day of the month,	onto the halves, the epact, and the day of the month,	vowel in ላዕለ; for "halves" see 4r.a25
+P09	f17r.a11	፲፮	፲፯	sure	If the matqe falls on Saturday, add 16 and you find Easter;	If the matqe falls on Saturday, add 17 and you find Easter;	straight foot as in ፲፯ of a08, no loop as in ፲፮ of a10. Saturday's addition 8 + 69 for Easter = 77 = 17 mod 30; the row in a06-a16 gives 22, 19, 17, 11, 26, 6
+P09	f17r.a15	በዐለ፶	በዐለ፵	sure	add 26 and you find Feast of the Fifty Days;	add 26 and you find Feast of the Forty Days;	three-pronged ፵, gone over in darker ink; the plain ፶ stands in the next line. The Feast of the Forty is Ascension: 8 + 108 = 116 = 26 mod 30; Pentecost 8 + 118 = 126 = 6, as a16 says
+P10	f17v.a01	በሀለ፡፶	በዐለ፡፶	sure	none	none	ዐ, as in በዐለ later in the line
+P10	f17v.a08	፻፯ዕለት	፻፺ዕለት	sure	From the matqe to the Paschal full-moon terminus is 107 days.	From the matqe to the Paschal full-moon terminus is 190 days.	the same ፺ as in ፻፺፰ (198) of a21. 190 = 6 x 30 + 10, and 17r.a20 adds 10 to the matqe for the terminus
+P10	f17v.a09	፻፴፪	፻፵፪	sure	from the matqe to the entrance of the Fast is 132 days;	from the matqe to the entrance of the Fast is 142 days;	the ፵ with its cross-stroke. 142 = 4 x 30 + 22, and 17r.a06 adds 22 on Saturday
+P10	f17v.a10	፻፴፩	፻፵፩	sure	if on Sunday, 131;	if on Sunday, 141;	the same ፵; 141 = 4 x 30 + 21, as 17r.a07
+P10	f17v.a15	ፍሥሕ፡አመ፡፲ወ፱	ፍሥሕ፡አመ፡፲ወ፬	sure	the Paschal full-moon terminus on the 19th;	the Paschal full-moon terminus on the 14th;	the closed ring of ፬; ፱ is open at the top with a bar. 5r.a03 also has the 14th always
+P01	f4r		read whole		none	none	all 54 lines read; the beginning of a27 has gone, the end of a14 is damaged by the hole; b22-b23 rubbed but legible. Numerals checked one by one: all as typed
+P02	f4v		read whole		none	none	all 54 lines read. In a02 the 60 of 365 has the same shape as an 8 (so also in 5v.a21 and a27); the sense gives 60. Other numerals as typed
+P03	f5r		read whole		none	none	all 56 lines read; b01-b13 at the right edge read in a wider cut. Numerals as typed
+P04	f5v		read whole		none	none	all 56 lines read, with the words above a10 and b18 and in the margin of a22. Numerals as typed but for b17; ፮ and ፯ differ in this hand only by the end of the foot (an open loop is ፮)
+P05	f6r		read whole		none	none	all 56 lines read. Two slips of the scribe are typed as they stand: a24-a25 ፲ ... ፻ወ፭፻ (the series asks for ፩ out of ፻ወ፭, 1 of 105) and b27 ፴ወ፱ (the series asks for ፵ወ፱, 49; the sign is the plain ፴)
+P06	f6v		read whole		none	none	all 56 lines read. Slip of the scribe, typed as it stands: a15 ፳ወ፬ (the series 105, 98 ... 7 asks for ፳ወ፩, 21). The other fractions 42, 35, 28, 14, 7 are right. b22 ወትገድድፍ stands so
+P07	f7r		read whole		none	none	all 54 lines read; nothing is written on the scar in a03. All other numerals as typed and right: 365, 8 years 10 days, 40 years 50 days, 532
+P08	f7v		read whole		none	none	all lines read but the end of b24, where one or two letters are rubbed out. b23-b25 are in darker ink, their numerals without red. Slip of the scribe, typed as it stands: b12 ፲ hours of day for Ḥamle (the row asks for ፲ወ፬, 14); a19 ተፈ for ተረፈ
+P09	f17r		read whole		none	none	all 24 lines read. Red in a01 also the ፯. All other numerals as typed and right by calculation (feast to feast: 27, 28, 24, 15)
+P10	f17v		read whole		none	none	all 24 lines read, those under the water stain (a11-a17) too. Years of the cycle recalculated with cal.py: Fast on 1 Yakkātit in 35, 130, 225, 320, Easter on 30 Miyāzyā in 103, 198, 293, 388, all as typed
