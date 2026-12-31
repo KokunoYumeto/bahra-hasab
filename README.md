@@ -4,6 +4,8 @@
 
 [PDF, Geʿez and English](bahra-hasab-gez-en.pdf), 69 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bahra_Hasab_The_Sea_of_Reckoning_Geez_and_English.epub) (EPUB, 0.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bahra_Hasab_The_Sea_of_Reckoning_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 How does one find Easter for any year, past or to come, with a few numbers and nothing written down? In Ethiopia it has been taught for centuries from handbooks like this one. It is written in Geʿez, the old language of Ethiopia. One divides the number of the year by 19, by 4, and by 7, and what is left over gives everything: the age of the moon, the weekday on which the year begins, the fasts and feasts of the Christians and of the Jews. The book also tells how the sun passes through its six gates and how the moon fills with light, evening by evening. It has tables for 532 years, after which everything begins again, and two for telling the hour by one's own shadow. It ends with the years of the world, from Adam to the kings of Ethiopia.
 
 The text stands in a small parchment manuscript in Munich (Bavarian State Library, Cod. aethiop. 174, copied perhaps around 1800). Its chronicle was written in 1463 or 1464; later hands went on with it. 165 notes explain the names and the words and calculate everything again, with one year as the example throughout, the year 7500 of the world, which began in September 2007.
