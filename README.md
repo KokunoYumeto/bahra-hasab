@@ -2,7 +2,7 @@
 
 > **How the English was checked.** Google Gemini 4 Carbon (effort high) typed the Geʿez from photographs of the manuscript and made the first translation in December 2026. Claude Opus 5.6 (effort high) read the English beside the Geʿez, and two more readers compared every line with the photographs, without knowing each other's work. Claude Opus 5.6 (effort extra high) decided between the readings and compared all 4,218 numbers of the tables with the photographs and with a calculation. Claude Opus 5.6 (effort max) divided the text by sense, compared it with the older printed treatises, and set the book. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bahra-hasab/issues).
 
-[PDF, Geʿez and English](bahra-hasab-gez-en.pdf), 69 pages
+[PDF, Geʿez and English](bahra-hasab-gez-en.pdf), 69 pages · on Hexagon: [2612.12764](https://hexagonmath.org/abs/2612.12764)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bahra_Hasab_The_Sea_of_Reckoning_Geez_and_English.epub) (EPUB, 0.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bahra_Hasab_The_Sea_of_Reckoning_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
