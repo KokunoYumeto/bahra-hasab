@@ -52,6 +52,12 @@ To translate the book into another language, start from `passages.tsv` and `note
 - "Add 8 and you find that of its year" (passage 24) has lost a numeral: the treatise printed by Scaliger has "of the 2nd year," and twice 19 less 30 is indeed 8.
 - The odd "Judith" on the tenth day of the moon (passage 27) is a slip for *Badri*, the day on which the Passover lamb was chosen. The same slip stands once in Scaliger's text.
 
+## Glossary
+
+The technical words of this translation are collected in a glossary, which anyone may use for other translations: [glossary.tsv](glossary.tsv).
+
+All our glossaries together: [look up a word](https://kokunoyumeto.github.io/mathematical-glossaries/) · [all lists with Geʿez words](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/geez.md) · [the whole collection](https://github.com/KokunoYumeto/mathematical-glossaries).
+
 ## Rights
 
 The text is old and in the public domain, and the library has marked its photographs as free of known rights ([photographs](https://www.digitale-sammlungen.de/en/view/bsb00165462)); they are not reproduced here. Where we hold rights, in the AI-produced translation, notes, corrections, programs, and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Geʿez letters in `reader/sa-glyphs.tex` come from Abyssinica SIL, whose data stay under the SIL Open Font License 1.1 (its text stands in that file).
